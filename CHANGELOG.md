@@ -6,6 +6,15 @@ adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.12.0] - 2026-12-23
+
+### Added
+
+- `Inspect\HeadReader` and `Inspect\InspectAnswer`: what a rendered page's head tells search engines and sharing sites, and the one JSON answer
+  every adapter gives the CMS's SEO check (`status`, `robotsHeader`, and the head's `title`, `description`, `image`,
+  `imageAlt`, `canonical`, `robots` and `jsonLd`). They moved here from contenir-seo-mezzio, so the Laminas MVC adapter
+  answers the check as the Mezzio one does.
+
 ## [0.11.0] - 2026-11-20
 
 ### Added
